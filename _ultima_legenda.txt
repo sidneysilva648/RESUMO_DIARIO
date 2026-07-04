@@ -1,0 +1,20 @@
+*RESUMO DIÁRIO – MONTAGEM MANAUS*
+_Saturday, 04/07/2026_
+
+📊 *DESEMPENHO DO DIA (03.07.2026)*
+✅ Sucesso:    286  (83%)
+❌ Insucesso:  58  (17%)
+📦 Total:      344
+
+📋 *GERAL DE OMs (04.07.2026)*
+👥 Atribuída:        331
+🚚 Liberada:         148
+📅 Data Fixa:        34
+📄 Pendente Com NF:  149
+📃 Pendente Sem NF:  332
+🔢 Total de OMs:     994
+
+⚠️ *VENCIDAS ATÉ 03.07.2026*
+👥 Atribuídas:     37
+✅ Liberadas:      5
+📊 Total Vencidas: 42
